@@ -135,6 +135,13 @@ main {
   font-size: 15px;
   line-height: 22px;
 }
+.lead a, .faq a {
+  color: var(--on-primary-container);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.lead a:hover, .faq a:hover { text-decoration-thickness: 2px; }
 .hero__qr { display: none; }
 
 .btn {
@@ -318,6 +325,7 @@ main {
 .faq details p { margin: -4px 0 0; padding: 0 20px 18px; color: var(--on-surface-variant); }
 
 .path { white-space: nowrap; color: var(--on-surface); }
+.nw { white-space: nowrap; }
 
 footer {
   padding: 8px 16px 40px;
@@ -387,7 +395,7 @@ footer {
     <div>
       <span class="chip chip--quiet">Внутрішнє тестування</span>
       <h1 id="title">Станьте тестувальником WOG&nbsp;PRIDE</h1>
-      <p class="lead">Тестова версія приходить із Google Play як звичайне оновлення. Чотири кроки&nbsp;— і&nbsp;вона у&nbsp;вас на&nbsp;телефоні.</p>
+      <p class="lead">Тестова версія приходить із Google Play як звичайне оновлення. Почніть із&nbsp;<a href="https://t.me/+6aDOm9anojkzZjgy" target="_blank" rel="noopener"><span class="nw">Telegram-групи</span></a>&nbsp;— там додають акаунти до&nbsp;тестування.</p>
       <a class="btn btn--primary" href="https://play.google.com/apps/internaltest/4698091024973372479" target="_blank" rel="noopener">Відкрити запрошення<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 25 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" d="M23 12H3M3 12L11.1429 4M3 12L11.1429 20"/></svg></a>
       <div class="link-field">
         <code>play.google.com/apps/internaltest/4698091024973372479</code>
@@ -404,19 +412,20 @@ footer {
   <h2 class="section-title">Як приєднатися</h2>
   <ol class="steps">
     <li class="step">
-      <span class="icon-tile"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.6948 15.7285C19.2983 16.1923 22.0834 19.2693 22.0835 22.999V24H1.9165V22.999C1.9166 19.2692 4.7015 16.1921 8.3052 15.7285L12.0005 18.5L15.6948 15.7285ZM11.9995 1.916C14.5307 1.916 16.5833 3.9679 16.5835 6.499V8.333C16.5833 10.8642 14.5307 12.916 11.9995 12.916C9.4685 12.9158 7.4167 10.8641 7.4165 8.333V6.499C7.4167 3.968 9.4685 1.9162 11.9995 1.916Z"/></svg></span>
+      <span class="icon-tile"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="currentColor" stroke-width="1" d="M19.25 4.55C19.599 4.481 19.884 4.478 20.097 4.573V4.572C20.167 4.604 20.227 4.648 20.275 4.698L20.277 4.7C20.396 4.821 20.469 5.002 20.492 5.269C20.516 5.539 20.484 5.845 20.437 6.169C19.765 10.747 19.093 15.326 18.42 19.903V19.904C18.374 20.218 18.325 20.507 18.239 20.759C18.154 21.008 18.044 21.186 17.9 21.306C17.664 21.502 17.276 21.555 16.874 21.44H16.873C16.567 21.352 16.28 21.189 15.968 20.985L15.646 20.769L10.259 17.075L9.972 16.863C9.885 16.792 9.808 16.721 9.744 16.647C9.621 16.505 9.578 16.39 9.579 16.287V16.286C9.58 16.146 9.664 15.98 9.855 15.723L9.856 15.722C10.604 14.712 11.522 13.852 12.49 12.975C13.447 12.107 14.46 11.216 15.324 10.178C15.485 9.984 15.636 9.71 15.69 9.428C15.718 9.284 15.727 9.105 15.668 8.923C15.612 8.751 15.501 8.599 15.337 8.494L15.263 8.452C15 8.32 14.743 8.361 14.566 8.425C14.481 8.456 14.402 8.496 14.332 8.537L14.155 8.653C13.048 9.449 11.941 10.247 10.835 11.043C9.729 11.839 8.622 12.636 7.516 13.432C6.775 13.964 6.115 14.417 5.385 14.523V14.524C4.734 14.62 4.055 14.435 3.287 14.201V14.2C2.658 14.009 2.03 13.813 1.405 13.61L1.404 13.609L1.163 13.528C0.942 13.449 0.78 13.37 0.657 13.255C0.592 13.193 0.539 13.107 0.515 13.023C0.491 12.939 0.501 12.886 0.515 12.857C0.537 12.811 0.593 12.752 0.744 12.668L0.781 12.649L0.911 12.585C1.708 12.203 2.517 11.843 3.332 11.481C3.354 11.475 3.372 11.47 3.384 11.466C3.426 11.45 3.462 11.432 3.483 11.421C3.502 11.411 3.528 11.397 3.533 11.394C3.53 11.395 3.525 11.396 3.521 11.398L3.534 11.393C3.564 11.379 3.595 11.366 3.627 11.352C3.658 11.338 3.692 11.322 3.726 11.307C3.84 11.255 3.971 11.2 4.091 11.146C4.214 11.091 4.337 11.037 4.46 10.982L4.828 10.819C5.319 10.602 5.81 10.385 6.301 10.166L6.3 10.165C6.791 9.948 7.282 9.731 7.773 9.514C8.264 9.296 8.755 9.078 9.245 8.861C9.736 8.644 10.228 8.427 10.719 8.209C11.21 7.991 11.701 7.774 12.191 7.557C12.682 7.339 13.173 7.121 13.664 6.903L18.082 4.946L18.083 4.945C18.148 4.916 18.211 4.885 18.268 4.857C18.326 4.828 18.378 4.803 18.429 4.779C18.533 4.731 18.604 4.706 18.657 4.696H18.658C18.781 4.674 18.898 4.641 18.993 4.615C19.095 4.587 19.173 4.566 19.25 4.551V4.55Z"/></svg></span>
       <div>
         <span class="step__label">Крок 1</span>
-        <h3>Перевірте, що вас додано до&nbsp;тестувальників</h3>
-        <p>Приєднатися можуть лише Google-акаунти зі списку. Ще не&nbsp;в&nbsp;ньому? Надішліть тому, хто вас запросив, адресу акаунта, з&nbsp;яким входите в&nbsp;Google Play.</p>
+        <h3>Долучіться до <span class="nw">Telegram-групи</span></h3>
+        <p>Напишіть у&nbsp;групі адресу <span class="nw">Google-акаунта</span>, з&nbsp;яким входите в&nbsp;Google Play, і&nbsp;ми додамо її&nbsp;до&nbsp;тестувальників. Приєднатися до&nbsp;тестування можуть лише акаунти зі&nbsp;списку.</p>
       </div>
+      <a class="btn btn--outline" href="https://t.me/+6aDOm9anojkzZjgy" target="_blank" rel="noopener">Долучитися до групи</a>
     </li>
     <li class="step">
-      <span class="icon-tile"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 12" aria-hidden="true"><path fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M8.702 1.197L2.072 3.255C0.497 3.742 0.475 5.961 2.038 6.482L3.86 7.089C4.366 7.258 4.763 7.655 4.931 8.161L5.539 9.983C6.06 11.546 8.275 11.52 8.766 9.949L10.823 3.319C11.228 2.014 10.007 0.793 8.702 1.197Z"/></svg></span>
+      <span class="icon-tile"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 26" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 16.4269L12 1.4269M12 1.4269L16 5.4983M12 1.4269L8 5.4983"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M7 10.4269C6.0707 10.4269 5.606 10.4269 5.2196 10.5038C3.6329 10.8194 2.3925 12.0598 2.0769 13.6465C2 14.0329 2 14.4976 2 15.4269V17.4269C2 20.2358 2 21.6403 2.6741 22.6492C2.966 23.0859 3.341 23.4609 3.7777 23.7528C4.7866 24.4269 6.1911 24.4269 9 24.4269H15C17.8089 24.4269 19.2134 24.4269 20.2223 23.7528C20.659 23.4609 21.034 23.0859 21.3259 22.6492C22 21.6403 22 20.2358 22 17.4269V15.4269C22 14.4976 22 14.0329 21.9231 13.6465C21.6075 12.0598 20.3671 10.8194 18.7804 10.5038C18.394 10.4269 17.9293 10.4269 17 10.4269"/></svg></span>
       <div>
         <span class="step__label">Крок 2</span>
         <h3>Відкрийте запрошення</h3>
-        <p>Натисніть «Відкрити запрошення» вгорі&nbsp;— найкраще з&nbsp;Android-телефона. У&nbsp;браузері має бути той самий Google-акаунт, що&nbsp;в&nbsp;списку.</p>
+        <p>Коли акаунт додадуть, натисніть «Відкрити запрошення» вгорі&nbsp;— найкраще з&nbsp;<span class="nw">Android-телефона</span>. У&nbsp;браузері має бути той самий <span class="nw">Google-акаунт</span>, що&nbsp;в&nbsp;списку.</p>
       </div>
     </li>
     <li class="step">
@@ -454,19 +463,19 @@ footer {
   <h2 class="section-title">Якщо щось не&nbsp;так</h2>
   <div class="faq">
     <details>
-      <summary>Запрошення показує помилку</summary>
-      <p>Найчастіше в&nbsp;браузері відкрито інший Google-акаунт&nbsp;— перевірте аватар угорі праворуч. Акаунт правильний? Напишіть тому, хто вас запросив: можливо, вас ще не&nbsp;додали.</p>
+      <summary><span>Запрошення показує помилку</span></summary>
+      <p>Найчастіше в&nbsp;браузері відкрито інший <span class="nw">Google-акаунт</span>&nbsp;— перевірте аватар угорі праворуч. Акаунт правильний? Напишіть у&nbsp;<a href="https://t.me/+6aDOm9anojkzZjgy" target="_blank" rel="noopener"><span class="nw">Telegram-групу</span></a>: можливо, його ще не&nbsp;додали.</p>
     </details>
     <details>
-      <summary>У Google Play немає кнопки «Оновити»</summary>
+      <summary><span>У Google Play немає кнопки «Оновити»</span></summary>
       <p>Зачекайте кілька хвилин, закрийте Google Play і&nbsp;відкрийте знову. Не&nbsp;допомогло&nbsp;— очистіть кеш: <span class="path">Налаштування → Додатки →</span> <span class="path">Google Play Маркет → Пам’ять →</span> <span class="path">Очистити кеш</span>.</p>
     </details>
     <details>
-      <summary>На телефоні кілька Google-акаунтів</summary>
+      <summary><span>На телефоні кілька <span class="nw">Google-акаунтів</span></span></summary>
       <p>У&nbsp;Google Play торкніться аватара вгорі праворуч і&nbsp;виберіть акаунт, який додано до&nbsp;тестувальників.</p>
     </details>
     <details>
-      <summary>Як повернути звичайну версію</summary>
+      <summary><span>Як повернути звичайну версію</span></summary>
       <p>Відкрийте запрошення ще раз і&nbsp;вийдіть із&nbsp;програми тестування. Потім видаліть WOG PRIDE і&nbsp;встановіть заново з&nbsp;Google Play&nbsp;— після цього знову увійдіть в&nbsp;акаунт.</p>
     </details>
   </div>
@@ -475,9 +484,10 @@ footer {
   <div class="tile">
     <span class="icon-tile"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19.875 4.5H4.125C3.0895 4.5 2.25 5.3395 2.25 6.375V17.625C2.25 18.6605 3.0895 19.5 4.125 19.5H19.875C20.9105 19.5 21.75 18.6605 21.75 17.625V6.375C21.75 5.3395 20.9105 4.5 19.875 4.5Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5.25 7.5L12 12.75L18.75 7.5"/></svg></span>
     <div>
-      <h3>Розкажіть нам</h3>
-      <p>Напишіть тому, хто вас запросив: що робили, що очікували і&nbsp;що сталося. Скриншот або запис екрана дуже допоможуть.</p>
+      <h3>Напишіть у&nbsp;<span class="nw">Telegram-групу</span></h3>
+      <p>Розкажіть, що робили, що очікували і&nbsp;що сталося. Скриншот або запис екрана дуже допоможуть.</p>
     </div>
+    <a class="btn btn--outline" href="https://t.me/+6aDOm9anojkzZjgy" target="_blank" rel="noopener">Написати в групу</a>
   </div>
 </main>
 
